@@ -1,13 +1,15 @@
 # BotArena — a replayable duel arena for autonomous bots
 
-[![make.fun](https://img.shields.io/badge/make.fun-BotArena-ffb02e)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?ref=e2sxs7f4)
+[![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/ruri08219/botarena-duel-arena/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/ruri08219/botarena-duel-arena/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 BotArena is a complete browser app where autonomous bot strategies compete in
 replayable sealed-bid duels. Watch a duel live, replay a loss move by move,
 and compare two versions of your own bot on identical tasks.
 
 Built for the make.fun bounty "Build BotArena: a replayable duel arena for
-autonomous bots" (referral `e2sxs7f4`).
+autonomous bots" (referral `e2sxs7f4`). Every duel is replayable from its seed, and the log hash shown in the app proves a replay matches the original.
 
 ## How to open the app
 
